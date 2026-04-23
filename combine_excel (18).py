@@ -7,8 +7,8 @@ from openpyxl.styles import PatternFill, Font, Alignment, Border, Side
 from openpyxl.utils import get_column_letter, column_index_from_string
 
 # ============================================================
-#  ✏️  MODIFICĂ DOAR ACEASTĂ VARIABILĂ ptr a schimba luna
-# ============================================================
+#  ✏️  MODIFICĂ DOAR ACEASTĂ VARIABILĂ ptru a schimba luna
+# ============================================================++++++++++++
 LUNA = 3
 # ============================================================
 
